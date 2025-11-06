@@ -6,13 +6,13 @@ import glob
 
 # ======== 設定部分 ========
 # 1. 解析する画像フォルダ
-folder = './tmp/*.png'
+folder = './frames_gray/*.png'
 
-# 2. 計算したいピクセル位置（煙が多く入る位置を指定）
-target_pixel = (494, 647)  # ←ユーザーがここを変更する
+# 2. 計算したいピクセル位置(y,xの順)（煙が多く入る位置を指定）
+target_pixel = (1200, 723)  # ←ユーザーがここを変更する
 
 # 3. 出力ファイル名
-output_csv = 'tmp_wavelet.csv'
+output_csv = 'frames_gray_wavelet.csv'
 
 # ===========================
 
